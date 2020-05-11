@@ -57,7 +57,7 @@
 === Users.messages.get() ===
 ==== Атрибути методу: ====
 {| class="wikitable"
-| NAME || DESCRIPTION  || TYPE|| style="text-align:center;" | 12,333.00
+| '''NAME''' || '''DESCRIPTION'''  || '''TYPE'''|| style="text-align:center;" |
 |-
 | Bread || Pie       || style="text-align:right;" | 500.00
 |-
