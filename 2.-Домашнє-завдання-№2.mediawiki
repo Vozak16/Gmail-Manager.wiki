@@ -57,11 +57,11 @@
 === Users.messages.get() ===
 ==== Атрибути методу: ====
 {| class="wikitable"
-| '''NAME''' ||      '''DESCRIPTION'''      || '''TYPE'''||style="text-align:center;"|
+|style="text-align:center;" '''NAME''' || style="text-align:center;"     '''DESCRIPTION'''      || style="text-align:center;"'''TYPE'''||
 |-
-| id         ||  ID листа, що отримується   || string    || style="text-align:right;"
+| style="text-align:right;"id         || style="text-align:right;"ID листа, що отримується   || style="text-align:right;"string    || 
 |-
-| userId.    || Поштова скринька користувача|| string    || style="text-align:right;" 
+| style="text-align:right;" userId.    || style="text-align:right;" Поштова скринька користувача|| style="text-align:right;" string    || 
 |}
 ==== Отримана json структура ====
 
