@@ -59,9 +59,9 @@
 {| class="wikitable"
 | '''NAME''' || '''DESCRIPTION'''  || '''TYPE'''|| style="text-align:center;" |
 |-
-| Bread || Pie       || style="text-align:right;" | 500.00
+| id ||  ID листа, що отримується   || string || style="text-align:right;" | 
 |-
-| Butter || Ice cream || style="text-align:right;" | 1.00
+| userId|| Поштова скринька користувача  || string|| style="text-align:right;" | 
 |}
 ==== Отримана json структура ====
 
