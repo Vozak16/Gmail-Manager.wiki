@@ -57,7 +57,7 @@
 === Users.messages.get() ===
 ==== Атрибути методу: ====
 {| class="wikitable"
-|style="text-align:center;" | '''NAME''' ||  style="text-align:center;" |  '''DESCRIPTION'''     ||style="text-align:center;" | "'''TYPE'''||
+|style="text-align:center;" | '''NAME''' ||  style="text-align:center;" |  '''DESCRIPTION'''     ||style="text-align:center;" | "'''TYPE'''
 |-
 | style="text-align:right;"id         || style="text-align:right;"ID листа, що отримується   || style="text-align:right;"string    || 
 |-
