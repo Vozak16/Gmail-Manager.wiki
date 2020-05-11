@@ -55,19 +55,13 @@
 Отже, ми будемо використовувати тільки один тип засобу Gmail API Users.messages. Цей засіб дає доступ до двох методів з потрібною нам інформацією: Users.messages.get() та Users.messages.list().
 
 === Users.messages.get() ===
-==== Атрибути методу ====
+==== Атрибути методу: ====
 {| class="wikitable"
-| Orange
-| Apple
-| style="text-align:right;" | 12,333.00
+| NAME || DESCRIPTION  || TYPE|| style="text-align:center;" | 12,333.00
 |-
-| Bread
-| Pie
-| style="text-align:right;" | 500.00
+| Bread || Pie       || style="text-align:right;" | 500.00
 |-
-| Butter
-| Ice cream
-| style="text-align:right;" | 1.00
+| Butter || Ice cream || style="text-align:right;" | 1.00
 |}
 ==== Отримана json структура ====
 
