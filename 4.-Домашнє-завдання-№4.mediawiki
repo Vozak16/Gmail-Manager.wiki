@@ -1,6 +1,6 @@
 ==Класи для реалізації необхідних структур даних==
 * Посилання на модуль, де реалізовані структури даних Simple Dictionary та Dynamic Array: <u>https://github.com/Vozak16/Gmail-Manager/blob/master/program_modules/containers.py</u>
 ==Класи для реалізації необхідних абстрактних типів даних==
-* Посилання на модуль, де реалізований Gmail Manager ADT : <u>https://github.com/Vozak16/Gmail-Manager/blob/master/program_modules/gmail_manager.py</u>
-* Посилання на модуль, де реалізований Unsubscribe ADT : <u>https://github.com/Vozak16/Gmail-Manager/blob/master/program_modules/unsubscribe.py</u>
+* Посилання на модуль, де міститься клас по реалізації Gmail Manager ADT : <u>https://github.com/Vozak16/Gmail-Manager/blob/master/program_modules/gmail_manager.py</u>
+* Посилання на модуль, де міститься клас по реалізації Unsubscribe ADT : <u>https://github.com/Vozak16/Gmail-Manager/blob/master/program_modules/unsubscribe.py</u>
 
