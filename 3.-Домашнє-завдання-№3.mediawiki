@@ -35,5 +35,10 @@
 # get_unread_info - забезпечує надання інформації по кількості прочитаних та непрочитаних листів за останній місяць.
 
 ==Приклади використання реалізації абстрактного типу даних.==
-# Посилання на приклад використання Unsubscribe ADT: <u>https://github.com/Vozak16/Gmail-Manager/tree/master/adt_work_examples</u>
+* Посилання на приклад використання Unsubscribe ADT: <u>https://github.com/Vozak16/Gmail-Manager/blob/master/adt_work_examples/test_unsubscribe_adt.py</u>
+* Посилання на приклад використання Gmail Manager ADT: <u>пізніше</u>
 
+==Діаграма класу для наступної реалізації необхідної структури даних==
+==Діаграми класів для наступної реалізації абстрактних типів даних==
+* Unsubscribe ADT
+* Gmail Manager ADT
