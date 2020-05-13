@@ -40,6 +40,6 @@
 
 ==Діаграма класу для наступної реалізації необхідної структури даних==
 ==Діаграми класів для наступної реалізації абстрактних типів даних==
-* Unsubscribe ADT
-* Gmail Manager ADT
+=== Unsubscribe ADT ===
+=== Gmail Manager ADT ===
 [[https://github.com/Vozak16/Gmail-Manager/blob/master/diagram_pics/GUser_diagram.png]]
