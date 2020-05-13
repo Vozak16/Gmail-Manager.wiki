@@ -39,7 +39,9 @@
 * Посилання на приклад використання Gmail Manager ADT: <u>https://github.com/Vozak16/Gmail-Manager/blob/master/adt_work_examples/example_gmail_manager_adt.py</u>
 
 ==Діаграма класу для наступної реалізації необхідної структури даних==
+[[https://github.com/Vozak16/Gmail-Manager/blob/master/diagram_pics/Data_Structure_diagram.png]]
 ==Діаграми класів для наступної реалізації абстрактних типів даних==
 === Unsubscribe ADT ===
+[[https://github.com/Vozak16/Gmail-Manager/blob/master/diagram_pics/GUnsubscribe_diagram.png]]
 === Gmail Manager ADT ===
 [[https://github.com/Vozak16/Gmail-Manager/blob/master/diagram_pics/GUser_diagram.png]]
