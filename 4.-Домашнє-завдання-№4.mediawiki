@@ -17,23 +17,23 @@
 ===Початкова сторінка - GET STARTED===
 
 Початкова сторінка GET STARTED в основному відіграє прдеставницьку роль нашого проекту, також саме тут здійснюється авторизація користувачем своєї скриньки та надання відповідних дозволів за домогою стандартного додатку Quickstart від Gmail API. Далі за натисненням кнопки "GET STARTED" користувач потрапляє на основну сторінку.
-![](https://github.com/Vozak16/Gmail-Manager/blob/master/usage_examples/get_started_1page.png)
+[[https://github.com/Vozak16/Gmail-Manager/blob/master/usage_examples/get_started_1page.png]]
 
 
 ===Головна сторінка - Home Page===
 
 Домашня сторінка нашошо веб-додатку відображає одну з найголовніших статистик щодо повідомлень поштової скриньки користувача. Тут розміщено дві кругові діаграми. Одна з них відповідає за репрезентацію кількості прочитаних повідомлень за останній місяць та непрочитаних. 
 
-![](https://github.com/Vozak16/Gmail-Manager/blob/master/usage_examples/read_unread_messages_page2.png)
+[[https://github.com/Vozak16/Gmail-Manager/blob/master/usage_examples/read_unread_messages_page2.png]]
 
 Друга діграма показує інформацію щодо кількості повідомлень за трьома категоріями: "Updates", "Social", "Promotions". Також ця сторінка відповідає за перехід до третьої сторінки, де зможе ознайомитись за більш детальною інформацією про повідомлення за вибраною категорією з бокового меню(side-bar menu).
 
-![](https://github.com/Vozak16/Gmail-Manager/blob/master/usage_examples/messages_by_main_categories_page2.png)
+[[https://github.com/Vozak16/Gmail-Manager/blob/master/usage_examples/messages_by_main_categories_page2.png]]
 
 ===Cторінка для взаємодії - Managing Page===
 
 Третя сторінка відображає більш детальну інформацію про усі повідомлення за попередньо вибраною категорією. А саме, інформацію щодо кількості повідомлень віділсаної кожним відправником у даній категорії за останні 30 днів. Це відображається у вигляді кругової діаграми. Також справа від неї розташований блок, де відбувається головна взаємодія користувача з поштовою скринькою. Тут перераховані ті відправники, від повідомлень яких можна відписатися та видалити повідомлення з поштової скриньки. На жаль, поки цей функціонал не вдалося реалізувати саме у веб-додатку, проте відповідні методи чудово працюють у розробленому GUser ADT(виникли деякі труднощі з під'єднанням їх саме до веб-додатку).
-![](https://github.com/Vozak16/Gmail-Manager/blob/master/usage_examples/messages_by_sender_page3.png)
+[[(https://github.com/Vozak16/Gmail-Manager/blob/master/usage_examples/messages_by_sender_page3.png]]
 
 
 
