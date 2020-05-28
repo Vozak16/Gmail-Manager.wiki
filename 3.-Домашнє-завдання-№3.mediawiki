@@ -39,6 +39,7 @@
 * Посилання на приклад використання Gmail Manager ADT: <u>https://github.com/Vozak16/Gmail-Manager/blob/master/adt_work_examples/example_gmail_manager_adt.py</u>
 
 ==Діаграма класу для наступної реалізації необхідної структури даних==
+Структуру даних словник було вибрано, тому що і в Unsubscribe ADT і в Gmail Manager ADT використовується пошук повідомлень за поштами відправників або повідомлень за категоріями. Оскільки пошук у словнику - це швидка операція O(1), то саме цей тип найкраще підходив для цієї задачі. Спочатку розглядався список, але після аналізу ефективності різних методів GUser , було вирішено змінити реалізацію на користь словника.
 [[https://github.com/Vozak16/Gmail-Manager/blob/master/diagram_pics/dictionary_diagram.png]]
 ==Діаграми класу '''GUser''' для наступної реалізації абстрактних типів даних Unsubscribe ADT і Gmail Manager ADT ==
 === GUser ===
